@@ -1,0 +1,13 @@
+# STORYTELLER by Unpredictable Sound
+# Requirements
+
+flask
+flask-cors
+librosa
+numpy
+scipy
+soundfile
+scikit-learn
+sqlalchemy
+mutagen
+tqdm

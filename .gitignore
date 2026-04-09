@@ -1,0 +1,32 @@
+# Platform-specific / generated
+python-embed/
+node_modules/
+dist/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Database (local data, not shared)
+*.db
+*.sqlite
+*.sqlite3
+
+# Python venv
+python/venv/
+venv/
+
+# Electron build artifacts
+.electron-builder-cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude local config
+.claude/
+storyteller/.claude/
+
+# Logs
+*.log
+npm-debug.log*

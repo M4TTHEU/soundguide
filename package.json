@@ -1,0 +1,62 @@
+{
+  "name": "storyteller",
+  "version": "1.0.0",
+  "description": "DJ set-building tool by Unpredictable Sound",
+  "author": "Unpredictable Sound",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win portable --config.win.sign=false"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "com.unpredictablesound.storyteller",
+    "productName": "Storyteller",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "python/**/*",
+      "!python/**/__pycache__/**",
+      "!python/**/*.pyc",
+      "!python/venv/**",
+      "!python/.venv/**",
+      "!python/data/**"
+    ],
+    "extraResources": [
+      {
+        "from": "python",
+        "to": "python",
+        "filter": [
+          "**/*",
+          "!**/__pycache__/**",
+          "!venv/**",
+          "!.venv/**"
+        ]
+      },
+      {
+        "from": "python-embed",
+        "to": "python-embed",
+        "filter": ["**/*"]
+      }
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "python/static/icon.ico"
+    },
+    "portable": {
+      "artifactName": "Storyteller-portable.exe"
+    }
+  }
+}
